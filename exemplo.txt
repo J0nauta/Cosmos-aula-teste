@@ -1,0 +1,6 @@
+001:squirtle
+002:wartortle
+003:blastoise
+004:bubasaur
+005:ivysaur
+006:venosaur
